@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AlphaTradingPro: La autoridad definitiva en Análisis de Mercados Financieros, Estrategias de Trading y Criptomonedas para 2025.">
+    <title>Análisis de Mercados Financieros y Trading 2025 | AlphaTradingPro</title>
+    
+    <!-- Restore Tailwind CDN and Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              alpha: {
+                900: '#0f172a', // Slate 900
+                800: '#1e293b', // Slate 800
+                500: '#64748b', // Slate 500
+                gold: '#f59e0b', // Amber 500
+                accent: '#0ea5e9', // Sky 500
+              }
+            },
+            fontFamily: {
+              serif: ['Georgia', 'Cambria', 'Times New Roman', 'Times', 'serif'],
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            }
+          },
+        },
+      }
+    </script>
+
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #475569; 
+      }
+      /* Widget container tweaks */
+      gecko-coin-price-chart-widget, 
+      gecko-coin-heatmap-widget, 
+      gecko-coin-converter-widget, 
+      gecko-coin-market-ticker-list-widget {
+        display: block;
+        width: 100%;
+        max-width: 100vw; /* Prevent overflow on mobile */
+      }
+    </style>
+
+    <!-- CoinGecko Widgets Scripts -->
+    <script src="https://widgets.coingecko.com/gecko-coin-price-chart-widget.js"></script>
+    <script src="https://widgets.coingecko.com/gecko-coin-heatmap-widget.js"></script>
+    <script src="https://widgets.coingecko.com/gecko-coin-converter-widget.js"></script>
+    <script src="https://widgets.coingecko.com/gecko-coin-market-ticker-list-widget.js"></script>
+
+    <!-- Babel Standalone: Allows browser to compile TSX/JSX on the fly -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Public Import Map (esm.sh) fixed for React 18 stability -->
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom": "https://esm.sh/react-dom@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "recharts": "https://esm.sh/recharts@2.12.2?external=react,react-dom",
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0?external=react,react-dom",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "vite": "https://esm.sh/vite@^7.2.7",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-alpha-900 text-slate-300 antialiased selection:bg-alpha-gold selection:text-white">
+    <div id="root"></div>
+    
+    <!-- App Entry Point - Set to text/babel for runtime compilation -->
+    <script type="text/babel" data-type="module" data-presets="react,typescript" src="/index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
